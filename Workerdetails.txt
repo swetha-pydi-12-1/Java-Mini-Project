@@ -1,0 +1,7 @@
+Name:swetha
+Age:19
+Mobile Number:1234567890
+Address:gsdjf
+Occupation:Farmer
+Availability:Available
+_________________
