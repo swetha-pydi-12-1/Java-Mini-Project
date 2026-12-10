@@ -24,7 +24,7 @@ Features
 
 Live Link
 
-GitHub Repository: https://github.com/swetha-pydi-12-1/Labour-Management-System
+GitHub Repository: https://swetha-pydi-12-1.github.io/Java-Mini-Project/
 
 How to Run the Project
 
