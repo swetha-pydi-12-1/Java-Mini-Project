@@ -5,3 +5,10 @@ Address:gsdjf
 Occupation:Farmer
 Availability:Available
 _________________
+Name:Ravi
+Age:45
+Mobile Number:5679802345
+Address:vijayanagaram
+Occupation:Farmer
+Availability:Available
+-----------------
